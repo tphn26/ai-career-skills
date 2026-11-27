@@ -1,0 +1,19 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files & logs
+*.tmp
+*.bak
+*.log
+
+# Environment variables / local secrets
+.env
+.env.*
